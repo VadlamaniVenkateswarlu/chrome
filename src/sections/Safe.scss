@@ -1,0 +1,152 @@
+.safe-section {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #ffffff 0%, #f1f3f4 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+
+    h2 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 700;
+      color: #1a1a1a;
+      line-height: 1.2;
+      
+      .highlight {
+        color: #34a853;
+        font-weight: 800;
+        position: relative;
+        
+        &::after {
+          content: '';
+          position: absolute;
+          bottom: -5px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 0;
+          height: 3px;
+          background: #34a853;
+          transition: width 0.6s ease;
+        }
+        
+        &:nth-child(2)::after { animation: underline 0.6s ease 0.2s forwards; }
+        &:nth-child(3)::after { animation: underline 0.6s ease 0.4s forwards; }
+        &:nth-child(4)::after { animation: underline 0.6s ease 0.6s forwards; }
+        &:nth-child(5)::after { animation: underline 0.6s ease 0.8s forwards; }
+      }
+    }
+  }
+
+  .section-intro {
+    text-align: center;
+    margin-bottom: 4rem;
+    
+    p {
+      font-size: 1.3rem;
+      color: #666;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+  }
+
+  .security-features {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    .security-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 2rem;
+      padding: 2rem;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border-left: 5px solid #34a853;
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateX(10px);
+        box-shadow: 0 15px 40px rgba(52, 168, 83, 0.15);
+      }
+
+      .feature-icon {
+        font-size: 3rem;
+        flex-shrink: 0;
+        margin-top: 0.5rem;
+      }
+
+      .feature-content {
+        flex: 1;
+
+        h3 {
+          font-size: 1.1rem;
+          font-weight: 700;
+          color: #34a853;
+          margin-bottom: 0.5rem;
+          letter-spacing: 1px;
+        }
+
+        h4 {
+          font-size: 1.3rem;
+          font-weight: 600;
+          color: #1a1a1a;
+          margin-bottom: 1rem;
+          line-height: 1.3;
+        }
+
+        p {
+          color: #666;
+          line-height: 1.6;
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+}
+
+@keyframes underline {
+  to {
+    width: 100%;
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .safe-section {
+    padding: 4rem 1rem;
+    
+    .section-header h2 {
+      font-size: 2.5rem;
+    }
+    
+    .section-intro p {
+      font-size: 1.1rem;
+    }
+    
+    .security-features {
+      gap: 2rem;
+      
+      .security-feature {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+        padding: 1.5rem;
+        
+        .feature-icon {
+          margin-top: 0;
+        }
+      }
+    }
+  }
+}

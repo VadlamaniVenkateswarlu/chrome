@@ -1,0 +1,9 @@
+// src/styles/_variables.scss
+$primary-color: #1a73e8;  // Google Blue
+$font-family: 'Google Sans', Arial, sans-serif;
+@use '../styles/variables' as *;
+
+.hero {
+  font-family: $font-family;
+  color: $primary-color;
+}

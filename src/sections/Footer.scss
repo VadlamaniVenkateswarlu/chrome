@@ -1,0 +1,268 @@
+.footer-section {
+  padding: 6rem 2rem 3rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .footer-header {
+    text-align: center;
+    margin-bottom: 4rem;
+
+    h2 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, #4285f4 0%, #34a853 50%, #fbbc05 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    p {
+      font-size: 1.3rem;
+      color: #cccccc;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+  }
+
+  .download-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 5rem;
+    flex-wrap: wrap;
+
+    .download-btn {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.5rem 2rem;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      min-width: 280px;
+      text-align: left;
+
+      .btn-icon {
+        font-size: 2rem;
+        flex-shrink: 0;
+      }
+
+      .btn-content {
+        display: flex;
+        flex-direction: column;
+
+        .btn-title {
+          font-size: 1.2rem;
+          font-weight: 600;
+          margin-bottom: 0.3rem;
+        }
+
+        .btn-subtitle {
+          font-size: 0.9rem;
+          opacity: 0.8;
+        }
+      }
+
+      &.primary {
+        background: linear-gradient(135deg, #4285f4 0%, #34a853 100%);
+        color: white;
+        box-shadow: 0 10px 30px rgba(66, 133, 244, 0.3);
+
+        &:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 15px 40px rgba(66, 133, 244, 0.4);
+        }
+      }
+
+      &.secondary {
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+
+        &:hover {
+          background: rgba(255, 255, 255, 0.2);
+          border-color: rgba(255, 255, 255, 0.3);
+          transform: translateY(-5px);
+        }
+      }
+    }
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 4rem;
+    padding: 3rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    .link-group {
+      h4 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        color: #4285f4;
+      }
+
+      .social-links,
+      .footer-nav {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+
+        .social-link,
+        .footer-link {
+          color: #cccccc;
+          text-decoration: none;
+          transition: all 0.3s ease;
+          font-size: 0.95rem;
+
+          &:hover {
+            color: #4285f4;
+            transform: translateX(5px);
+          }
+        }
+      }
+
+      .social-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+
+        .social-link {
+          padding: 0.5rem 1rem;
+          background: rgba(255, 255, 255, 0.1);
+          border-radius: 20px;
+          border: 1px solid rgba(255, 255, 255, 0.1);
+
+          &:hover {
+            background: rgba(66, 133, 244, 0.2);
+            border-color: #4285f4;
+            transform: translateY(-2px);
+          }
+        }
+      }
+    }
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    flex-wrap: wrap;
+    gap: 2rem;
+
+    .google-brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+
+      .mini-logo {
+        width: 40px;
+        height: 40px;
+        background: linear-gradient(135deg, #4285f4 0%, #34a853 50%, #fbbc05 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: white;
+      }
+
+      span {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #cccccc;
+      }
+    }
+
+    .legal-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+
+      .legal-link {
+        color: #999;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: #4285f4;
+        }
+      }
+    }
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 4rem 1rem 2rem;
+    
+    .footer-header {
+      margin-bottom: 3rem;
+      
+      h2 {
+        font-size: 2.5rem;
+      }
+      
+      p {
+        font-size: 1.1rem;
+      }
+    }
+    
+    .download-buttons {
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+      
+      .download-btn {
+        min-width: 100%;
+        max-width: 320px;
+      }
+    }
+    
+    .footer-links {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      
+      .link-group {
+        text-align: center;
+        
+        .social-links {
+          justify-content: center;
+        }
+      }
+    }
+    
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+      gap: 1.5rem;
+      
+      .legal-links {
+        justify-content: center;
+      }
+    }
+  }
+}
